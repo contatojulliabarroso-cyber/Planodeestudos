@@ -1,0 +1,27 @@
+COMO PUBLICAR COM A IA FUNCIONANDO
+
+1. Descompacte o zip no computador.
+2. Crie uma conta em github.com, clique em "New repository" e crie o repositório.
+3. No repositório, clique em "uploading an existing file" e arraste TUDO que está
+   dentro da pasta (index.html, netlify.toml, LEIA-ME.txt e a pasta netlify).
+   Clique em "Commit changes".
+4. Em app.netlify.com: "Add new project" > "Import an existing project" > GitHub >
+   escolha o repositório > "Deploy". Não precisa preencher comando de build.
+5. Abra o site e teste "Criar metas e cronograma".
+
+A IA
+- Em planos do Netlify baseados em créditos (inclusive o grátis), o "AI Gateway"
+  fornece a chave sozinho, depois do primeiro deploy de produção. O uso consome
+  os créditos da sua conta.
+- Se aparecer "falta a chave", ou se preferir usar a cota grátis do Google:
+  gere uma chave em aistudio.google.com, e no Netlify vá em
+  Project configuration > Environment variables, crie GEMINI_API_KEY com essa
+  chave e faça um novo deploy (Deploys > Trigger deploy).
+
+NUNCA cole a chave dentro do index.html.
+
+BOM SABER
+- No site publicado, check-ins, notas e plano ficam salvos no navegador de cada
+  pessoa. Não passam de um aparelho para outro.
+- Registros que você já fez na versão anterior não são transferidos.
+- Para trocar o nome no rodapé, procure por "Todos os direitos reservados" no index.html.
